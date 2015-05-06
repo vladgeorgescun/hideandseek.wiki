@@ -22,7 +22,7 @@ The game has the following features:
 
 ## Deployment and Installation (Developers only)
 
-Please see the [[links wiki page|DeploymentAndInstallation]] wiki page for more info.
+Please see the [[links wiki page|Deployment-And-Installation]] wiki page for more info.
 
 ## Useful links
 
