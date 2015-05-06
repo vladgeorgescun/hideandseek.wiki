@@ -22,8 +22,8 @@ The game has the following features:
 
 ## Deployment and Installation (Developers only)
 
-Please see the [DeploymentAndInstallation] wiki page for more info.
+Please see the [[links wiki page|DeploymentAndInstallation]] wiki page for more info.
 
 ## Useful links
 
-Please see the [Useful-Links] wiki page for more info.
+Please see the [[links wiki page|Useful-Links]] for more info.
