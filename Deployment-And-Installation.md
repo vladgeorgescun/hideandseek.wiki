@@ -1,3 +1,11 @@
 ## Deployment And Installation
 
-TODO: Complete
+### Required node modules
+
+The following node_modules are required
+* express
+* http
+* log4js
+* nodeunit
+* node-uuid
+* socket.io
