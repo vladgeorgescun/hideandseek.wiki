@@ -9,3 +9,7 @@ The following node_modules are required
 * nodeunit
 * node-uuid
 * socket.io
+
+### Game startup
+
+TODO: Complete
