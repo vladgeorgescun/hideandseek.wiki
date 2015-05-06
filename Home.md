@@ -26,4 +26,4 @@ Please see the [DeploymentAndInstallation] wiki page for more info.
 
 ## Useful links
 
-Please see the [UsefulLinks] wiki page for more info.
+Please see the [Useful-Links] wiki page for more info.
